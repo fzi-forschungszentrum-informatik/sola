@@ -1,0 +1,24 @@
+[project]
+name = "sola"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb>=1.0.15",
+    "loguru>=0.7.3",
+    "open-clip-torch",
+    "pillow>=11.2.1",
+    "scipy>=1.16.0",
+    "streamlit>=1.45.1",
+    "torch>=2.7.1",
+    "tqdm>=4.67.1",
+    "transformers>=4.53.2",
+    "typer>=0.16.0",
+]
+
+[tool.uv.sources]
+open-clip-torch = { git = "https://github.com/mlfoundations/open_clip" }
+
+[tool.uv]
+package = true
