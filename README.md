@@ -16,7 +16,7 @@ You can find more information about the structure of SOLA in our [papers](#️-c
 For easy execution of SOLA you need the Python package manager [uv](https://docs.astral.sh/uv/).
 You can find the installation instructions for uv here: [https://docs.astral.sh/uv/getting-started/installation/](https://docs.astral.sh/uv/getting-started/installation/).
 
-> [!Warning]Note
+> [!IMPORTANT]
 > If you are using Windows, you must install the [build tools for C++](https://visualstudio.microsoft.com/de/visual-cpp-build-tools/).
 
 After installing uv, clone this repository and execute the following commands in the root folder of the repository.
@@ -29,7 +29,7 @@ All images in the `<PATH_TO_ADD>` folder and in subfolders are added:
 uv run manage_sola.py add <PATH_TO_ADD>
 ```
 
-> [!Warning]Note
+> [!IMPORTANT]
 > The first time `manage_sola.py` is executed, the models are downloaded, so this process may take longer.
 
 
